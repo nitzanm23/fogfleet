@@ -1,5 +1,5 @@
 /**
- * Battleship Game: game flow tests.
+ * FogFleet: game flow tests.
  *
  * Full battles in a fake DOM: turns, hits and sinks, repeated shots, accuracy, the computer's win,
  * and pause.
@@ -57,7 +57,7 @@ async function setup(context) {
       random: seeded(),
       ...scripted,
     });
-  const saved = () => JSON.parse(env.storage.getItem("battleship-game:v1"));
+  const saved = () => JSON.parse(env.storage.getItem("fogfleet:v1"));
   return { ...env, game, squares, square, fire, start, saved };
 }
 

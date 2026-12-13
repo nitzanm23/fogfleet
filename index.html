@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en">
   <!--
-    Battleship Game: classic Battleship against a computer opponent (portfolio demo).
+    FogFleet: classic Battleship against a computer opponent (portfolio demo).
     Sections: Opening screen, Header, Setup screen, Game screen, Result dialog, Footer.
     Boards and fleet lists are filled in by scripts/game.js.
   -->
@@ -12,15 +12,15 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="Battleship Game is classic Battleship against a computer opponent with three difficulty levels, custom fleets, saved stats, and full keyboard play."
+      content="FogFleet is classic Battleship against a computer opponent with three difficulty levels, custom fleets, saved stats, and full keyboard play."
     />
     <meta name="author" content="NM Dev · Nitzan Mizrachi" />
     <meta name="theme-color" content="#2a3e4a" />
 
-    <title>Battleship Game | Classic Battleship vs. the Computer</title>
+    <title>FogFleet | Classic Battleship vs. the Computer</title>
 
     <link rel="icon" href="./assets/icons/favicon.ico" type="image/x-icon" />
-    <link rel="canonical" href="https://nitzanm23.github.io/battleship-game/" />
+    <link rel="canonical" href="https://nitzanm23.github.io/fogfleet/" />
 
     <!-- Home screen install (Android, iOS) -->
     <link rel="manifest" href="./manifest.webmanifest" />
@@ -28,28 +28,28 @@
 
     <!-- Social sharing preview (LinkedIn, Slack, WhatsApp, X). These require absolute URLs -->
     <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="Battleship Game" />
+    <meta property="og:site_name" content="FogFleet" />
     <meta
       property="og:title"
-      content="Battleship Game | Classic Battleship vs. the Computer"
+      content="FogFleet | Classic Battleship vs. the Computer"
     />
     <meta
       property="og:description"
-      content="Battleship Game is classic Battleship against a computer opponent with three difficulty levels, custom fleets, saved stats, and full keyboard play."
+      content="FogFleet is classic Battleship against a computer opponent with three difficulty levels, custom fleets, saved stats, and full keyboard play."
     />
     <meta
       property="og:url"
-      content="https://nitzanm23.github.io/battleship-game/"
+      content="https://nitzanm23.github.io/fogfleet/"
     />
     <meta
       property="og:image"
-      content="https://nitzanm23.github.io/battleship-game/assets/images/og-image.jpg"
+      content="https://nitzanm23.github.io/fogfleet/assets/images/og-image.jpg"
     />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta
       property="og:image:alt"
-      content="Battleship Game: the enemy board and the player's fleet during a battle, on desktop and phone"
+      content="FogFleet: the enemy board and the player's fleet during a battle, on desktop and phone"
     />
     <meta name="twitter:card" content="summary_large_image" />
 
@@ -91,8 +91,8 @@
         src="./assets/logos/logo.svg"
         class="page-loader__logo u-shadow-white"
         alt=""
-        width="1245"
-        height="283"
+        width="301"
+        height="70"
         draggable="false"
       />
     </div>
@@ -103,9 +103,9 @@
         <img
           src="./assets/logos/logo.svg"
           class="site-header__logo u-shadow-halo"
-          alt="Battleship Game"
-          width="1245"
-          height="283"
+          alt="FogFleet"
+          width="301"
+          height="70"
           draggable="false"
         />
       </h1>
@@ -286,7 +286,7 @@
 
           <noscript>
             <p class="setup-screen__noscript">
-              Turn on JavaScript to play Battleship Game.
+              Turn on JavaScript to play FogFleet.
             </p>
           </noscript>
 
@@ -480,7 +480,7 @@
     <footer class="footer">
       <p class="footer__disclaimer">Browser game · Portfolio demonstration</p>
       <p class="footer__copyright">
-        &copy; <span id="footer-year">2026</span> Battleship Game. Built by
+        &copy; <span id="footer-year">2026</span> FogFleet. Built by
         <a href="https://nm-dev.com" target="_blank" rel="noopener noreferrer"
           ><svg class="icon" aria-hidden="true" focusable="false">
             <use href="./assets/icons/icons.svg#code" /></svg

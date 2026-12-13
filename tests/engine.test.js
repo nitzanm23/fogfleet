@@ -1,5 +1,5 @@
 /**
- * Battleship Game: engine tests.
+ * FogFleet: engine tests.
  *
  * Setup validation, fleet placement, shots, sinking, remaining ships, and the computer's
  * targeting.

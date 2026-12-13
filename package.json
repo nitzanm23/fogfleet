@@ -1,5 +1,5 @@
 {
-  "name": "battleship-game",
+  "name": "fogfleet",
   "private": true,
   "description": "A static turn-based Battleship game with a fair computer opponent.",
   "license": "MIT",

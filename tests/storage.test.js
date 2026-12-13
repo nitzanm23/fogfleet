@@ -1,5 +1,5 @@
 /**
- * Battleship Game: storage tests.
+ * FogFleet: storage tests.
  *
  * Defaults, the saved setup, switches and record, tampered data, and a storage that throws.
  */
@@ -9,7 +9,7 @@ import assert from "node:assert/strict";
 import { createStore } from "../scripts/storage.js";
 
 function memoryStorage(initial) {
-  const data = new Map(initial ? [["battleship-game:v1", initial]] : []);
+  const data = new Map(initial ? [["fogfleet:v1", initial]] : []);
   return {
     getItem: (key) => data.get(key) ?? null,
     setItem: (key, value) => data.set(key, value),

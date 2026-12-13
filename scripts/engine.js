@@ -1,5 +1,5 @@
 /**
- * Battleship Game: game rules and the computer opponent.
+ * FogFleet: game rules and the computer opponent.
  *
  * Pure functions with no DOM, timers, or audio, so the rules run the same in the browser and in
  * the Node test suite. Boards are square grids stored as flat arrays

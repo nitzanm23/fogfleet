@@ -1,5 +1,5 @@
 /**
- * Battleship Game: saved settings and statistics.
+ * FogFleet: saved settings and statistics.
  *
  * The last setup (board, fleet, difficulty), the music and sound choices, and the win/loss record
  * are kept in localStorage between visits. Storage can be blocked (private mode, strict settings),

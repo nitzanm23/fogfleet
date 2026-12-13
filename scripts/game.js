@@ -1,5 +1,5 @@
 /**
- * Battleship Game: match flow and screen updates.
+ * FogFleet: match flow and screen updates.
  *
  * Owns one match at a time: both fleets, whose turn it is, the computer's delayed shot, and the
  * result. Rules and the opponent's strategy come from engine.js, so this file only turns them into

@@ -1,5 +1,5 @@
 /**
- * Battleship Game: startup tests.
+ * FogFleet: startup tests.
  *
  * Restoring the saved setup, starting a battle from the form, and the result dialog's Escape key.
  */
@@ -12,7 +12,7 @@ async function startup(context, saved) {
   const env = installFakeDom(context);
   globalThis.localStorage = env.storage;
   context.after(() => delete globalThis.localStorage);
-  if (saved) env.storage.setItem("battleship-game:v1", JSON.stringify(saved));
+  if (saved) env.storage.setItem("fogfleet:v1", JSON.stringify(saved));
   await freshImport("scripts/index.js");
   return env;
 }

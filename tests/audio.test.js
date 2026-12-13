@@ -1,5 +1,5 @@
 /**
- * Battleship Game: audio tests.
+ * FogFleet: audio tests.
  *
  * Lazy loading, music and effect switches, replaying effects, and a music start the browser
  * blocks.

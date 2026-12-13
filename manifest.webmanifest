@@ -1,6 +1,6 @@
 {
-  "name": "Battleship Game",
-  "short_name": "Battleship",
+  "name": "FogFleet",
+  "short_name": "FogFleet",
   "description": "Classic Battleship against a computer opponent with three difficulty levels.",
   "start_url": "./",
   "scope": "./",

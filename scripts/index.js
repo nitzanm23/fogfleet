@@ -1,5 +1,5 @@
 /**
- * Battleship Game: startup.
+ * FogFleet: startup.
  *
  * Fills the setup form with the last saved setup, connects the form and buttons to the game
  * module, and sets the footer year. Kept separate from game.js so the match logic can be

@@ -1,4 +1,4 @@
-# CI/CD for Battleship Game
+# CI/CD for FogFleet
 #
 # On every push to main:  test and validate  ->  package the site  ->  deploy to GitHub Pages
 # On every pull request:  test and validate only (nothing is published)
