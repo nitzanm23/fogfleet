@@ -25,7 +25,7 @@ permissions:
 
 jobs:
   validate:
-    name: Test, validate HTML & Lighthouse
+    name: Format, test, validate HTML & Lighthouse
     runs-on: ubuntu-latest
     steps:
       - name: Check out the code
@@ -35,6 +35,10 @@ jobs:
         uses: actions/setup-node@v7
         with:
           node-version: 22
+
+      # Fails if any file is not in Prettier's default format.
+      - name: Check formatting
+        run: npx --yes prettier@3.10.2 --check .
 
       # Runs the game's unit and behavior tests with Node's built-in test runner (no packages
       # to install). Any failing test stops the deploy.

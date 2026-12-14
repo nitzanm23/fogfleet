@@ -131,7 +131,7 @@ The flow tests run the real `game.js` against a small fake DOM, a controllable c
 - **Python + NumPy + ffmpeg:** sound effect generator (`tools/make-sfx.py`, not needed to play)
 - **Black Ops One:** self-hosted display font in `vendor/fonts/`
 - **Font Awesome Free 6.7.2:** 10 icons in one SVG sprite (`assets/icons/icons.svg`)
-- **GitHub Actions:** tests, HTML validation, Lighthouse CI, and GitHub Pages deployment
+- **GitHub Actions:** Prettier check, tests, HTML validation, Lighthouse CI, and GitHub Pages deployment
 
 ---
 
@@ -193,7 +193,7 @@ npm test
 
 ### CI & deployment
 
-Every push and pull request runs [`ci.yml`](.github/workflows/ci.yml): the test suite, `html-validate`, and Lighthouse CI, which fails the run if Accessibility, Best Practices, or SEO drop below 95. Pushes to `main` that pass are deployed to GitHub Pages, publishing only the files the browser needs (no tests, tools, or docs). Dependabot opens one grouped update a month for the workflow's actions.
+Every push and pull request runs [`ci.yml`](.github/workflows/ci.yml): a Prettier check, the test suite, `html-validate`, and Lighthouse CI, which fails the run if Accessibility, Best Practices, or SEO drop below 95. Pushes to `main` that pass are deployed to GitHub Pages, publishing only the files the browser needs (no tests, tools, or docs). Dependabot opens one grouped update a month for the workflow's actions.
 
 ---
 
