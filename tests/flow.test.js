@@ -57,7 +57,7 @@ async function setup(context) {
       random: seeded(),
       ...scripted,
     });
-  const saved = () => JSON.parse(env.storage.getItem("fogfleet:v1"));
+  const saved = () => JSON.parse(env.storage.getItem("fogfleet:game:v1"));
   return { ...env, game, squares, square, fire, start, saved };
 }
 

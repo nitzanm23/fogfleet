@@ -12,7 +12,7 @@ async function startup(context, saved) {
   const env = installFakeDom(context);
   globalThis.localStorage = env.storage;
   context.after(() => delete globalThis.localStorage);
-  if (saved) env.storage.setItem("fogfleet:v1", JSON.stringify(saved));
+  if (saved) env.storage.setItem("fogfleet:game:v1", JSON.stringify(saved));
   await freshImport("scripts/index.js");
   return env;
 }
