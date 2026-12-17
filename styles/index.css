@@ -1137,6 +1137,15 @@ button.board__square:not(.is-hit, .is-miss):focus-visible::before {
   text-align: center;
 }
 
+/* The logo above the credit lines, a little quieter than the header's */
+.footer__logo {
+  display: block;
+  width: auto;
+  height: 30px;
+  margin: 0 auto var(--space-2);
+  opacity: 0.9;
+}
+
 .footer__disclaimer {
   margin-bottom: var(--space-1);
   opacity: 0.8;
