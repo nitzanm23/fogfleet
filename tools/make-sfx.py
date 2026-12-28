@@ -1,5 +1,4 @@
-"""
-FogFleet: sound effects generator.
+"""FogFleet: sound effects generator.
 
 Builds every sound effect in assets/audio from noise and plain waveforms, so the game ships no
 third-party samples. Run it again after changing a sound:

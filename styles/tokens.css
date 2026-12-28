@@ -21,7 +21,7 @@
   --color-muted: #2f3e47;
   --color-navy: #2a3e4a;
 
-  /* Board squares */
+  /* The squares of the board. */
   --color-water: #cfe9f5;
   --color-water-deep: #9fd0e8;
   --color-ship-dark: #3e4a52;

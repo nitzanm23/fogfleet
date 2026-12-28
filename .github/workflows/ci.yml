@@ -1,7 +1,7 @@
-# CI/CD for FogFleet
+# CI/CD for FogFleet.
 #
 # On every push to main:  test and validate  ->  package the site  ->  deploy to GitHub Pages
-# On every pull request:  test and validate only (nothing is published)
+# On every pull request:  test and validate only (nothing is published).
 #
 # One-time setup in the repository: Settings -> Pages -> Source: "GitHub Actions".
 

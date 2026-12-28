@@ -185,7 +185,7 @@ h3 {
 .setup-screen {
   display: grid;
   flex: 1;
-  /* Lets the card shrink to the narrowest phones */
+  /* Lets the card shrink to the narrowest phones. */
   grid-template-columns: minmax(0, 1fr);
   place-items: center;
   padding: var(--space-4);
@@ -256,7 +256,7 @@ html.is-loaded .setup-screen__card {
 }
 
 .setup-form__group {
-  /* A fieldset is otherwise as wide as its widest row */
+  /* A fieldset is otherwise as wide as its widest row. */
   min-inline-size: 0;
   padding: var(--space-3) var(--space-4) var(--space-4);
   border-radius: var(--radius-md);
@@ -1137,7 +1137,7 @@ button.board__square:not(.is-hit, .is-miss):focus-visible::before {
   text-align: center;
 }
 
-/* The logo above the credit lines, a little quieter than the header's */
+/* The logo above the credit lines, a little quieter than the header's. */
 .footer__logo {
   display: block;
   width: auto;
