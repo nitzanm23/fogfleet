@@ -58,7 +58,7 @@ It has no framework and no build step. The rules and the computer's strategies l
 - **Custom battles:** Six board sizes and any fleet that fits. If a fleet cannot fit with a gap between ships, the game says so before the battle starts.
 - **Animated battle:** Misses throw up a splash and a ripple, hits explode and keep burning, and a sunk ship appears as a burnt hull that flashes square by square while the board shakes. Your own fleet is drawn as whole ships, not loose squares.
 - **Clear feedback:** A red reticle shows where you are aiming, the latest shot on each board is ringed, and fleet lists show which ships are still afloat.
-- **Saved progress:** Your last setup, music and sound choices, wins, losses, and fewest shots to win are kept between visits.
+- **Saved progress:** Your last setup, music, and sound choices, wins, losses, and fewest shots to win are kept between visits.
 - **Keyboard play:** Arrow keys aim across the enemy board, Home and End jump to the corners, and Enter fires.
 - **Pause and fair play:** Pause stops the computer mid-aim and resumes with the time it had left. Switching tabs pauses the battle automatically.
 - **Animated results:** A ship rides the waves for a victory and sinks for a defeat, drawn in CSS instead of GIFs.
@@ -166,7 +166,7 @@ fogfleet/
 │   └── make-sfx.py       # generates the sound effects
 ├── vendor/               # self-hosted font and license files
 ├── docs/                 # README screenshots, demo GIF, signatures
-└── .github/              # CI workflow, Dependabot, html-validate and Lighthouse settings
+└── .github/              # CI workflow, Dependabot, html-validate, and Lighthouse settings
 ```
 
 ---
