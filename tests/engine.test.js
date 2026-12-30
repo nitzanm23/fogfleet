@@ -73,11 +73,11 @@ test("setup accepts every supported grid and the standard fleet", () => {
     assert.deepEqual(validateSetup(size, standard).lengths, [2, 3, 3, 4, 5]);
   }
 });
-test("setup rejects missing, fractional or unsupported board sizes", () => {
+test("setup rejects missing, fractional, or unsupported board sizes", () => {
   for (const size of [0, 9, 16, NaN, 10.5, Infinity])
     assert.equal(validateSetup(size, standard).valid, false);
 });
-test("setup rejects empty fleets, fractions, negative counts and nonfinite counts", () => {
+test("setup rejects empty fleets, fractions, negative counts, and nonfinite counts", () => {
   assert.equal(validateSetup(10, { 2: 0, 3: 0, 4: 0, 5: 0 }).valid, false);
   for (const count of [-1, 0.5, 31, NaN, Infinity, undefined]) {
     assert.equal(validateSetup(10, { ...standard, 2: count }).valid, false);
@@ -132,7 +132,7 @@ test("invalid shots have no side effects", () => {
     assert.equal(shoot(fleet, index).status, "invalid");
   assert.equal(fleet.shots.size, 0);
 });
-test("sunk identity, ship counts and final victory are correct", () => {
+test("sunk identity, ship counts, and final victory are correct", () => {
   const fleet = createFleet(10, [2, 2, 3], random());
   assert.equal(allSunk(fleet), false);
   for (const ship of fleet.ships) {
